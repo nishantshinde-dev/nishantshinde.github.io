@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Work | Nishant Shinde</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Inter',sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:#e2e8f0;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:25px 80px;
+            background:#020617;
+        }
+
+        nav h2{
+            color:#38bdf8;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#e2e8f0;
+            margin-left:25px;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        /* SECTION */
+
+        .timeline-section{
+            padding:80px 20px;
+        }
+
+        .timeline-section h1{
+            text-align:center;
+            font-size:42px;
+            margin-bottom:80px;
+            color:#38bdf8;
+        }
+
+        /* TIMELINE CONTAINER */
+
+        .timeline{
+            position:relative;
+            max-width:900px;
+            margin:auto;
+        }
+
+        /* Vertical Line */
+
+        .timeline::before{
+            content:"";
+            position:absolute;
+            left:150px;
+            top:0;
+            width:3px;
+            height:100%;
+            background:#38bdf8;
+        }
+
+        /* TIMELINE ITEM */
+
+        .timeline-item{
+            position:relative;
+            margin-bottom:80px;
+            padding-left:200px;
+        }
+
+        /* Date */
+
+        .timeline-date{
+            position:absolute;
+            left:0;
+            top:0;
+            width:130px;
+            text-align:right;
+            font-weight:600;
+            color:#38bdf8;
+        }
+
+        /* Dot */
+
+        .timeline-item::before{
+            content:"";
+            position:absolute;
+            left:143px;
+            top:6px;
+            width:16px;
+            height:16px;
+            background:#38bdf8;
+            border-radius:50%;
+        }
+
+        /* Card */
+
+        .timeline-content{
+            background:#1e293b;
+            padding:30px;
+            border-radius:14px;
+            border:1px solid transparent;
+            transition:all .3s ease;
+        }
+
+        .timeline-content:hover{
+            transform:translateY(-6px);
+            border-color:#38bdf8;
+            background:#0f172a;
+        }
+
+        .company{
+            font-size:22px;
+            font-weight:600;
+            margin-bottom:10px;
+        }
+
+        .timeline-content ul{
+            margin-top:12px;
+            padding-left:20px;
+        }
+
+        .timeline-content li{
+            margin-bottom:8px;
+            color:#cbd5e1;
+        }
+
+        /* FOOTER */
+
+        footer{
+            text-align:center;
+            padding:30px;
+            background:#020617;
+            color:#64748b;
+            margin-top:60px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            nav{
+                padding:20px 25px;
+            }
+
+            .timeline::before{
+                left:20px;
+            }
+
+            .timeline-item{
+                padding-left:60px;
+            }
+
+            .timeline-item::before{
+                left:13px;
+            }
+
+            .timeline-date{
+                position:relative;
+                width:auto;
+                text-align:left;
+                margin-bottom:10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Nishant Shinde</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<section class="timeline-section">
+    <h1>Professional Journey</h1>
+
+    <div class="timeline">
+
+        <!-- NAVADHAN CAPITAL -->
+
+        <div class="timeline-item">
+            <div class="timeline-date">
+                Jul 2024 – Present
+            </div>
+
+            <div class="timeline-content">
+                <div class="company">Navadhan Capital Pvt. Ltd. (Fintech)</div>
+                Full Stack Developer architecting and developing scalable, high-availability applications serving 1000+ users.
+                <ul>
+                    <li>Achieved 40% API latency reduction and 35% faster release cycles through microservices architecture and Kubernetes-driven CI/CD automation</li>
+                    <li>Architected full-stack geospatial planning engine with OSM, geoJSON, and ISRO-standard DIGIPIN spatial indexing for catchment automation</li>
+                    <li>Designed collections workflow engine with EMI lifecycle management, DPD bucket classification, and automated route-based servicing</li>
+                    <li>Built event-driven workflows using Temporal and Serverless Workflow specifications, reducing system errors by 30%</li>
+                    <li>Engineered enterprise-grade cheque lifecycle and contact management modules with audit-safe soft deletion and role-based access</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- COGNIFRONT SOFTWARE INTERNSHIP -->
+
+        <div class="timeline-item">
+            <div class="timeline-date">
+                Jan 2023 – Mar 2023
+            </div>
+
+            <div class="timeline-content">
+                <div class="company">Cognifront Software Pvt. Ltd.</div>
+                Full Stack Development Intern gaining hands-on experience in modern web technologies and software development practices.
+                <ul>
+                    <li>Developed responsive web applications using React.js and Node.js, implementing RESTful APIs and database integration</li>
+                    <li>Collaborated on agile development teams, participating in code reviews, version control with Git, and deployment processes</li>
+                    <li>Learned industry-standard practices including testing methodologies, debugging techniques, and performance optimization</li>
+                    <li>Contributed to real-world projects, gaining experience in full-stack development lifecycle from planning to deployment</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Nishant Shinde
+</footer>
+
+</body>
+</html>

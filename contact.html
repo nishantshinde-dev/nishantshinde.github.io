@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Nishant Shinde</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Inter',sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#0f172a,#1e293b);
+            color:#e2e8f0;
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:25px 80px;
+            background:#020617;
+        }
+
+        nav h2{
+            color:#38bdf8;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#e2e8f0;
+            margin-left:25px;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        /* CENTER SECTION */
+
+        .container{
+            flex:1;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:40px 20px;
+        }
+
+        .contact-box{
+            width:100%;
+            max-width:600px;
+            background:rgba(30,41,59,0.6);
+            backdrop-filter:blur(15px);
+            padding:50px;
+            border-radius:18px;
+            border:1px solid rgba(56,189,248,0.3);
+            box-shadow:0 0 40px rgba(56,189,248,0.15);
+            text-align:center;
+            animation:fadeIn 1s ease forwards;
+        }
+
+        .contact-box h1{
+            font-size:38px;
+            margin-bottom:35px;
+            color:#38bdf8;
+        }
+
+        /* Contact items */
+
+        .contact-item{
+            margin-bottom:20px;
+            font-size:17px;
+            transition:.3s;
+        }
+
+        .contact-item a{
+            color:#cbd5e1;
+            text-decoration:none;
+            word-break:break-all;
+        }
+
+        .contact-item:hover{
+            transform:translateY(-5px);
+            color:#38bdf8;
+        }
+
+        .contact-item:hover a{
+            color:#38bdf8;
+        }
+
+        /* FOOTER */
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#020617;
+            color:#64748b;
+        }
+
+        /* Animation */
+
+        @keyframes fadeIn{
+            from{
+                opacity:0;
+                transform:translateY(40px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        /* Responsive */
+
+        @media(max-width:768px){
+            nav{
+                padding:20px 25px;
+            }
+
+            .contact-box{
+                padding:30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Nishant Shinde</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="work.html">Work</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="contact-box">
+        <h1>Contact Me</h1>
+
+        <div class="contact-item">
+            📧 <a href="mailto:nilshinde9102@gmail.com">nilshinde9102@gmail.com</a>
+        </div>
+
+        <div class="contact-item">
+            📱 <a href="tel:+919579108130">+91-9579108130</a>
+        </div>
+
+        <div class="contact-item">
+            💼 <a href="https://www.linkedin.com/in/contact-nishant-shinde/" target="_blank">
+            linkedin.com/in/contact-nishant-shinde
+        </a>
+        </div>
+
+        <div class="contact-item">
+            💻 <a href="https://github.com/nishantshinde-dev" target="_blank">
+            github.com/nishantshinde-dev
+        </a>
+        </div>
+
+        <div class="contact-item">
+            📍 Mumbai, India
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2026 Nishant Shinde
+</footer>
+
+</body>
+</html>
